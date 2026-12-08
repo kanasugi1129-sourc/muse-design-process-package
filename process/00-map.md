@@ -55,3 +55,38 @@
 
 「矢を射ってから的を描く／矢を射ちながら的を描く」。矢（アイデア）と的（課題・評価基準）を同時に動かしながら、納まりの良い位置を繰り返し探索するのが、このプロセスの基本姿勢である（上野学、Yang Chia-Han のイラストに由来）。
 ただし、コンセプトが確定した後は的（アタリ）は動かさない。確定前と確定後で、的の扱いが変わる。
+
+## 読み込み対応表（入口スキルからの参照用）
+
+今いる要素と、読むファイルの対応。判断に使う物差しも、ここで引く。
+
+| 今いる要素 | 読むファイル | 主な物差し・点検 |
+|---|---|---|
+| 現象把握・観察 | `phenomenon.md` | `references.md`（事例の集め方） |
+| ペルソナ | `persona.md` | `checklists/stage-checks.md`（ペルソナ適合） |
+| 要求 | `requirements.md` | `templates/requirements.md` |
+| 真の要求 | `true-requirements.md` | `persona.md`（能力の読み直し） |
+| コンセプト | `concept.md` | `templates/concept.md`、`checklists/human-handoff.md`（確定は段階B） |
+| 名付け | `naming.md` | `references.md`（他アプリの事例と決定理由） |
+| 手段 | `means.md` | 評価軸は真の要求から導出する（`examples/means-evaluation-derivation.md` は導出の一例） |
+| モデリング | `modeling.md` | `checklists/stage-checks.md`（OOUI観点） |
+| 仕様 | `specification.md` | `rulers/design-principles.md`、`rulers/size.md` |
+| 画面・実装 | `implementation.md` | `rulers/motion.md`、`rulers/japanese-ui.md`、`design-system/` |
+| レビュー | `review.md` | `checklists/pre-report-check.md` |
+
+## 堂々巡りの扱い
+
+同じ要素同士を、同じ理由で繰り返し往復して、新しい情報が出なくなったら、それは堂々巡りである。続けるのではなく止めて、「前提を置き直しますか」と人間に渡す（段階は、その前提の重さで決める。コンセプトに関わるものは段階B）。
+
+## 矛盾が起きた時の優先順位（暫定）
+
+要素同士が矛盾したら、次の順位で、下位の方を直す。
+
+確定したコンセプト ＞ 真の要求 ＞ ペルソナの能力 ＞ 通常の要求 ＞ 暫定の物差し・作例
+
+### この順位を破ってよい場合（判断基準）
+- 上位の要素が、まだ「仮置き」の状態である時（確定していない上位の拘束力は弱い。その場合は上位側を直してよい）
+- 矛盾の原因が、上位側の記述の古さや誤りにあると判断できる材料がある時
+- どちらの場合も、破った理由を検討ログに残す。コンセプトの確定そのものに関わる破り方は、勝手に行わず、人間に段階Bで渡す
+
+上位同士がぶつかった場合は、AIで決め切らず、人間に渡す。

@@ -23,7 +23,7 @@
 - `--ease-enter: cubic-bezier(0, 0, 0, 1)`
 - `--ease-exit: cubic-bezier(0.3, 0, 1, 1)`
 - `--ease-emphasized-enter: cubic-bezier(0.05, 0.7, 0.1, 1)`
-- `--ease-origin-enter: cubic-bezier(0.35, 0.25, 0.2, 1)`（受け箱シート専用。一段構成で起点が読めるよう、前半の速度を抑えたカーブ）
+- `--ease-origin-enter: cubic-bezier(0.35, 0.25, 0.2, 1)`（抽出元のプロジェクトで、一覧から開くシート表示にだけ使う値。一段構成で起点が読めるよう、前半の速度を抑えたカーブ）
 
 置換の原則：reduced-motion では移動・スケールを不透明度の変化等へ置き換え・短縮する。
 

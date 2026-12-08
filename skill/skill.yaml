@@ -1,0 +1,5 @@
+name: "design-process"
+title: "デザインプロセス"
+description: "人間の制作プロセス（要素同士を行ったり来たりする型）をAIにも行わせるための入口スキル。本体は repo 側が正本で、このスキルは読み込み順序と必須手順だけを持つ。"
+category: "Work and knowledge"
+include_in_prompt: false
